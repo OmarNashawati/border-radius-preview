@@ -42,7 +42,7 @@ slider.addEventListener("input", function () {
   calculateValue();
 });
 
-copyBtn.addEventListener("click", (e) => {
+copyBtn.addEventListener("click", function (e) {
   navigator.clipboard.writeText(code.textContent);
 });
 
