@@ -1,0 +1,38 @@
+:root {
+  --blue: #0176ff;
+  --light-blue: #5ea4f9;
+
+  --dark-blue-700: #1b3556;
+  --dark-blue-800: #101c32;
+  --dark-blue-900: #0c1729;
+
+  --blue-gray-300: #97a2b5;
+  --blue-gray-500: #324154;
+  --blue-gray-600: #1e2a3a;
+
+  --white: #ebf7ff;
+
+  --text: var(--white);
+  --background: linear-gradient(
+    125deg,
+    var(--dark-blue-700),
+    var(--dark-blue-800)
+  );
+}
+
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: 0;
+}
+
+body {
+  height: 100vh;
+  background: var(--background);
+  background-repeat: no-repeat;
+  color: var(--text);
+  font-size: 14px;
+  font-family: sans-serif;
+}
